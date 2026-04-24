@@ -152,18 +152,18 @@ function loadGraphic(theme = "default") {
 		}
 	}
 	
-	THEME.dPath_open                = new sprite_drawer_white(THEME.path_open,    CDEF.blue);
-	THEME.dPath_open_20             = new sprite_drawer_white(THEME.path_open_20, CDEF.blue);
+	if(struct_has(THEME, "path_open"))    THEME.dPath_open                = new sprite_drawer_white(THEME.path_open,    CDEF.blue);
+	if(struct_has(THEME, "path_open_20")) THEME.dPath_open_20             = new sprite_drawer_white(THEME.path_open_20, CDEF.blue);
 	
-	THEME.dFile_save                = new sprite_drawer_white(THEME.file_save);
-	THEME.dFile_load                = new sprite_drawer_white(THEME.file_load);
+	if(struct_has(THEME, "file_save"))    THEME.dFile_save                = new sprite_drawer_white(THEME.file_save);
+	if(struct_has(THEME, "file_load"))    THEME.dFile_load                = new sprite_drawer_white(THEME.file_load);
 	
-	THEME.dGradient_keys_blend      = new sprite_drawer_white(THEME.gradient_keys_blend);
-	THEME.dGradient_keys_distribute = new sprite_drawer_white(THEME.gradient_keys_distribute);
-	THEME.dGradient_keys_reverse    = new sprite_drawer_white(THEME.gradient_keys_reverse);
+	if(struct_has(THEME, "gradient_keys_blend"))      THEME.dGradient_keys_blend      = new sprite_drawer_white(THEME.gradient_keys_blend);
+	if(struct_has(THEME, "gradient_keys_distribute")) THEME.dGradient_keys_distribute = new sprite_drawer_white(THEME.gradient_keys_distribute);
+	if(struct_has(THEME, "gradient_keys_reverse"))    THEME.dGradient_keys_reverse    = new sprite_drawer_white(THEME.gradient_keys_reverse);
 	
-	THEME.dFolder_add               = new sprite_drawer_white(THEME.folder_add, COLORS._main_value_positive);
-	THEME.dCache_clear              = new sprite_drawer_white(THEME.cache_remove, COLORS._main_value_negative);
+	if(struct_has(THEME, "folder_add"))   THEME.dFolder_add               = new sprite_drawer_white(THEME.folder_add, COLORS._main_value_positive);
+	if(struct_has(THEME, "cache_remove")) THEME.dCache_clear              = new sprite_drawer_white(THEME.cache_remove, COLORS._main_value_negative);
 	
 }
 
